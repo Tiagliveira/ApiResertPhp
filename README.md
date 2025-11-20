@@ -2,7 +2,7 @@
 
 Bem-vindo ao repositório do meu projeto de API desenvolvido com **Laravel** e **SQLite**, criado com o objetivo de praticar e demonstrar a construção de um **CRUD completo**. Este projeto representa meu compromisso com o aprendizado contínuo e a aplicação de boas práticas no desenvolvimento backend.
 
-## 🧠 Sobre o Projeto
+## Sobre o Projeto
 
 Este é um projeto **didático**, criado do zero, com foco em:
 
@@ -14,22 +14,22 @@ Este é um projeto **didático**, criado do zero, com foco em:
 
 Embora o front-end tenha sido utilizado apenas para testes, toda a lógica da API foi desenvolvida por mim, com atenção especial à escalabilidade e legibilidade.
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **Laravel** (Framework PHP)
 - **PHP**
 - **SQLite** (Banco de dados leve e prático)
 - **Artisan CLI** (para migrations, seeders e gerenciamento da aplicação)
 
-## 📂 Funcionalidades
+## Funcionalidades
 
-- 🔹 Criar registros
-- 🔹 Listar dados
-- 🔹 Atualizar informações
-- 🔹 Excluir registros
-- 🔹 Popular o banco com dados iniciais via Seeder
+- Criar registros
+- Listar dados
+- Atualizar informações
+- Excluir registros
+- Popular o banco com dados iniciais via Seeder
 
-## ⚙️ Como Executar Localmente
+## Como Executar Localmente
 
 1. Clone o repositório:
    ```bash
@@ -51,11 +51,11 @@ Embora o front-end tenha sido utilizado apenas para testes, toda a lógica da AP
     php artisan serve
 
 
-📌 Observações Importantes
+ Observações Importantes
 - Este projeto foi desenvolvido com fins educacionais.
 - O front-end utilizado foi apenas para validação da API e não representa desenvolvimento autoral.
 - Todo o backend foi criado do zero, com foco em clareza, organização e boas práticas.
-👨‍💻 Autor
+Autor
 Tiago de Oliveira Pereira
 Desenvolvedor em formação, apaixonado por tecnologia e por transformar ideias em soluções reais.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/tiagoliveira-)
